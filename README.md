@@ -88,4 +88,4 @@ Backups of the original files are in `~/canberra-backup/` if you need to restore
 
 ## License
 
-MIT
+GPL-3.0
